@@ -1,6 +1,6 @@
 # Tiny HTTP service
 
-Requires Docker with the Compose plugin. From this folder, start it with:
+Requires Docker with the Compose plugin. From this folder, start it with.:
 
 ```sh
 docker compose up --build -d
